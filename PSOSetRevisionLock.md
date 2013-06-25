@@ -3,5 +3,5 @@ it cannot be reset.
 
 Under the hood, this action updates the Content Status table. 
 <pre>
-UPDATE CONTENTSTATUS SET REVISIONLOCK = 'Y'
+UPDATE CONTENTSTATUS SET REVISIONLOCK = 'Y' WHERE CONTENTID = ?
 </pre>
