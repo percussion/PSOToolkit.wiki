@@ -2,5 +2,6 @@ A simple workflow action that sets the Revision Lock of the content item.  Once 
 it cannot be reset.   
 
 Under the hood, this action updates the Content Status table. 
-
+<pre>
 UPDATE CONTENTSTATUS SET REVISIONLOCK = 'Y'
+</pre>
