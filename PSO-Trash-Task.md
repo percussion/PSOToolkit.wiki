@@ -33,4 +33,4 @@ A separate view can be made to show items with AA relationships to items in tras
 
 This code uses some API calls that should not be used in normal applications - these have been used to bypass regular process steps and validation code to force adding of items to folders, and transitions that may have failed through regular mechanisms. 
 
-The internal javadoc for this extension is served at [http://[host]:[port]/Rhythmyx/Docs/Rhythmyx/PSOToolkit/com/percussion/pso/tasks/TrashTask.html](http://[host]:[port]/Rhythmyx/Docs/Rhythmyx/PSOToolkit/com/percussion/pso/tasks/TrashTask.html)
+The internal javadoc for this extension is served at http://[host]:[port]/Rhythmyx/Docs/Rhythmyx/PSOToolkit/com/percussion/pso/tasks/TrashTask.html
