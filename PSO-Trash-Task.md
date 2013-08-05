@@ -23,7 +23,7 @@ The conventional set-up involves adding a new state to the appropriate workflows
 
 Orphaned items will be moved into the trash folder. Orphaned items will be placed into a folder based upon their community and the date they were found, e.g. 
 
-            //Folders/{trash folder name}/{community name}/Orphaned-20101112           
+            //Folders/[trash folder name]/[community name]/Orphaned-20101112           
 
 The sys_title of orphaned items will be appended with (1) (2) etc, if there are duplicates. If more than 200 orphaned items are found for the community and date, subfolders 1-200,201-400 etc. will be created. 
 
