@@ -1,4 +1,4 @@
-This extension can be called to move and cleanup orphaned items using a specified trash folder and state. 
+This extension can be called to move and clean-up orphaned items using a specified trash folder and state. 
 
 Items moved to the specified folder will be forced into the specified trash state if in some other state, using a comma separated list of transitions to attempt. Items in the trash state will be purged after an optionally-specified number of days. This includes items not in or previously moved to the trash folder. 
 
