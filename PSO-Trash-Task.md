@@ -7,16 +7,16 @@ determines whether orphaned items are moved to the specified trashFolder
 #### numberOfDays (integer)
 the number of days to preserve items prior to their purge. Setting this value to -1 will prevent item purge.
 
-orphanIsError (true/false)
+#### orphanIsError (true/false)
 determines whether the occurrence of an orphan is treated as an error for notification purposes
 
-transitionNames (comma-separated list of TRIGGER names)
+#### transitionNames (comma-separated list of TRIGGER names)
 trigger names in the list will be tried sequentially in order to transition the item to the specified trashState
 
-trashFolder (folder path)
+#### trashFolder (folder path)
 the folder for storing moved orphan/trash items.  Must begin with "//Folders/"
 
-trashState (workflow state name)
+#### trashState (workflow state name)
 the name of the target trash state
 
 The conventional set-up involves adding a new state to the appropriate workflows, e.g. "trash," as well as transitions from each of the pre-existing workflow states to this new "trash" state. For each transition so created, a common trigger should be specified (e.g. "MoveToTrash.") This is the trigger parameter entered in the "transitionNames" field shown above. 
