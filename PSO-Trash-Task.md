@@ -1,10 +1,10 @@
 This extension can be called to move and clean-up orphaned items using a specified trash folder and state. Typical implementation is to create a new Scheduled Task via Content Explorer's Admin tab, specifying pso_cleanupTraskTask as the extension.
 
-# Parameters:
-## moveOrphans (true/false) 
+### Parameters:
+#### moveOrphans (true/false) 
 determines whether orphaned items are moved to the specified trashFolder
 
-## numberOfDays (integer)
+#### numberOfDays (integer)
 the number of days to preserve items prior to their purge. Setting this value to -1 will prevent item purge.
 
 orphanIsError (true/false)
