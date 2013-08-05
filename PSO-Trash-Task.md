@@ -1,4 +1,4 @@
-This extension can be called to move orphaned items into a specified trash folder and workflow state. The typical implementation involves creating a new Scheduled Task via Content Explorer's Admin tab, specifying pso_cleanupTraskTask as the extension.
+This extension can be called to find and move orphaned items into a specified trash folder and transition them to a specified workflow state. The typical implementation involves creating a new Scheduled Task via Content Explorer's Admin tab, and specifying pso_cleanupTraskTask as the extension.
 
 #### Parameters:
 **moveOrphans** (true/false)   
@@ -27,12 +27,12 @@ Orphaned items will be moved into the trash folder, and placed into a sub-folder
 
 The sys_title of orphaned items will be appended with (1) (2) etc, if there are duplicates. If more than 200 orphaned items are found for a given community and date, subfolders 1-200,201-400 etc, will be created. 
 
-Items moved to the specified folder will be forced into the specified trash state if in some other state, using the comma separated list of triggers to attempt. Items in the trash state will be purged after the specified number of days, where number of days is greater than or equal to zero AND days is not equal to -1. N.b. that this includes _all_ items in the trash state, not only those moved to the trash folder by this extension. Trash folders rendered empty by the purge operation will be removed after processing. 
+Items moved to the specified folder will be forced into the specified trash workflow state if in some other state, using the comma separated list of triggers to attempt. Items in the trash state will be purged after the specified number of days, where number of days is greater than or equal to zero AND days is not equal to -1. N.b. that this includes _all_ items in the trash state, not only those moved to the trash folder by this extension. Trash folders rendered empty by the purge operation will be removed after processing. 
 
-A separate view can be made to show items with AA relationships to items in trash state so they can be manually cleaned up before automatic removal. 
+A separate view can be made to show items with AA relationships to items in trash state so they can be manually cleaned-up before automatic removal. 
 
-This code uses some API calls that should not be used in normal applications - these have been used to bypass regular process steps and validation code to force adding of items to folders, and transitions that may have failed through regular mechanisms. 
+This code uses API calls that should not be used in normal applications - calls that have been used in this case to bypass regular processing steps and validation code in order to force adding of items to folders, and to force transitions that may have failed through regular mechanisms. 
 
-The internal Javadoc for this extension is served at 
+The internal Javadoc for this extension is located at 
           
            http://[host]:[port]/Rhythmyx/Docs/Rhythmyx/PSOToolkit/com/percussion/pso/tasks/TrashTask.html
