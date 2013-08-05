@@ -33,7 +33,7 @@ Items moved to the specified folder will be forced into the specified trash work
 
 A separate view can be made to show items with AA relationships to items in trash state so they can be manually cleaned-up before automatic removal. -->
 
-This code uses API calls that should not be used in normal applications - calls that have been used in this case to bypass regular processing steps and validation code in order to force adding of items to folders, and to force transitions that may have failed through regular mechanisms. 
+This code uses API calls that should not be used in normal applications - API calls that have been used in this case to bypass regular processing steps and validation code in order to force adding of items to folders, and to force transitions that may have failed through regular mechanisms. 
 
 The internal Javadoc for this extension is located at 
           
