@@ -1,4 +1,4 @@
-This extension can be called to move and orphaned items into a specified trash folder and workflow state. The typical implementation involves creating a new Scheduled Task via Content Explorer's Admin tab, specifying pso_cleanupTraskTask as the extension.
+This extension can be called to move orphaned items into a specified trash folder and workflow state. The typical implementation involves creating a new Scheduled Task via Content Explorer's Admin tab, specifying pso_cleanupTraskTask as the extension.
 
 #### Parameters:
 **moveOrphans** (true/false)   
