@@ -10,4 +10,4 @@ The PSOToolkit includes a set of sample and utility extensions for Percussion CM
 [PSO Copy Parameter](https://github.com/percussion/PSOToolkit/wiki/PSO-Copy-Parameter)  
 [PSO Thumbnail Generator](https://github.com/percussion/PSOToolkit/wiki/PSO-Thumbnail-Generator)  
 ### Tasks
-[PSO Trash Task](blah)
+[PSO Trash Task](https://github.com/percussion/PSOToolkit/wiki/PSO-Trash-Task)
