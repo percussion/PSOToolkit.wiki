@@ -1,4 +1,4 @@
-This extension can be called to move and clean-up orphaned items using a specified trash folder and state. Typical implementation is to create a new Scheduled Task via Content Explorer's Admin tab, specifying pso_cleanupTraskTask as the extension.
+This extension can be called to move and orphaned items into a specified trash folder and workflow state. The typical implementation involves creating a new Scheduled Task via Content Explorer's Admin tab, specifying pso_cleanupTraskTask as the extension.
 
 #### Parameters:
 **moveOrphans** (true/false)   
@@ -32,3 +32,5 @@ Items moved to the specified folder will be forced into the specified trash stat
 A separate view can be made to show items with AA relationships to items in trash state so they can be manually cleaned up before automatic removal. 
 
 This code uses some API calls that should not be used in normal applications - these have been used to bypass regular process steps and validation code to force adding of items to folders, and transitions that may have failed through regular mechanisms. 
+
+The internal javadoc for this extension is served at [http://[host]:[port]/Rhythmyx/Docs/Rhythmyx/PSOToolkit/com/percussion/pso/tasks/TrashTask.html](http://[host]:[port]/Rhythmyx/Docs/Rhythmyx/PSOToolkit/com/percussion/pso/tasks/TrashTask.html)
