@@ -22,7 +22,9 @@ the name of the target trash state
 The conventional set-up involves adding a new state to the appropriate workflows, e.g. "trash," as well as transitions from each of the pre-existing workflow states to this new "trash" state. For each transition so created, a common trigger should be specified (e.g. "MoveToTrash.") This is the trigger parameter entered in the "transitionNames" field shown above. 
 
 Orphaned items will be moved into the trash folder. Orphaned items will be placed into a folder based upon their community and the date they were found, e.g. 
-    //Folders/{trash folder name}/{community name}/Orphaned-20101112 
+
+            //Folders/{trash folder name}/{community name}/Orphaned-20101112           
+
 The sys_title of orphaned items will be appended with (1) (2) etc, if there are duplicates. If more than 200 orphaned items are found for the community and date, subfolders 1-200,201-400 etc. will be created. 
 
 Items moved to the specified folder will be forced into the specified trash state if in some other state, using the comma separated list of triggers to attempt. Items in the trash state will be purged after the specified number of days, where number of days >= 0. This includes items not in or previously moved to the trash folder. Empty trash folders below the top level community folder will be removed after processing. A separate view can be made to show items with AA relationships to items in trash state so they can be manually cleaned up before automatic removal. 
