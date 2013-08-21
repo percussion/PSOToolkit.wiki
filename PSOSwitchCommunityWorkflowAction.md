@@ -1,0 +1,1 @@
+This Workflow action allows content to be updated to a different community based when a given workflow transition is fired.   
