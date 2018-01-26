@@ -8,7 +8,7 @@ Once installed, you can use an IDE of your choice to create a custom package/cla
 
 ## **Implementation**
 
-To find a current implementation example, refer to the PSExampleEditionTask.java class found in src/com/percussion/editiontask.
+To find a current implementation example, refer to the PSExampleEditionTask.java class found in src/com/percussion/editiontasks.
 
 This class `implements` the `IPSEditionTask` interface and needs to implement three methods:
 
