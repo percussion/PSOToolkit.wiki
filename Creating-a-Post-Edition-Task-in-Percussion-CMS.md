@@ -55,4 +55,6 @@ Updating the `<Extension>` will require that the "name" and "className" attribut
 4) Once the desired edition is selected, click 'Action --> Add Post Task' from the drop down on the top left.
 5) Towards the bottom, you will be able to select the newly created Post-Edition Task.  Add the new task and click the 'save' button towards the top of the screen.
 
+![Adding a Post Edition Task](http://help.percussion.com/Assets/images/postedition2.PNG)
+
 At this point, the new Post-Edition Task will have been added to the desired publishing edition and will be executed when the publishing job is run.
