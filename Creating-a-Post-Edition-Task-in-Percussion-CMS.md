@@ -26,17 +26,17 @@ Once a Post-Edition Task class has been completed, it needs to be registered as 
 
 1. Locate the Extensions.xml in the root of the PSOToolkit project.  A new entry is required in this file to register our new class.  The `<Extension>` can mirror the one found below:
 
-> <Extension categorystring="editiontask" context="global/percussion/task/" deprecated="no" handler="Java" 
->                 name="perc_ExamplePostEditionTask" restoreRequestParamsOnError="no">
-> 		<initParam name="com.percussion.user.description">
-> 		  Workflows the edition
-> 		</initParam>
-> 		<initParam name="com.percussion.extension.version">1</initParam>
-> 		<initParam name="className">com.percussion.pso.editiontasks.PSExampleEditionTask</initParam>
-> 		<initParam name="com.percussion.extension.reentrant">yes</initParam>
-> 		<interface name="com.percussion.rx.publisher.IPSEditionTask"/>
-> 		<suppliedResources/>
-> 	</Extension>
+`               <Extension categorystring="editiontask" context="global/percussion/task/" deprecated="no" handler="Java" 
+                 name="perc_ExamplePostEditionTask" restoreRequestParamsOnError="no">
+ 		<initParam name="com.percussion.user.description">
+ 		  Workflows the edition
+ 		</initParam>
+ 		<initParam name="com.percussion.extension.version">1</initParam>
+ 		<initParam name="className">com.percussion.pso.editiontasks.PSExampleEditionTask</initParam>
+ 		<initParam name="com.percussion.extension.reentrant">yes</initParam>
+ 		<interface name="com.percussion.rx.publisher.IPSEditionTask"/>
+ 		<suppliedResources/>
+ 	</Extension>`
 
 Updating the `<Extension>` will require that the "name" and "className" attributes are updated accordingly.
 
