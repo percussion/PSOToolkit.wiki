@@ -40,6 +40,8 @@ Once a Post-Edition Task class has been completed, it needs to be registered as 
 
 Updating the `<Extension>` will require that the "name" and "className" attributes are updated accordingly.
 
+This example can also be located in the Extensions.xml document located in the root of the PSOToolkit directory.
+
 2. From here, the project needs to be reinstalled following the same procedure outlined in the README.md file.
 
 3. At this point, the Percussion CMS can be restarted, and our new Post-Edition Task will can be added to existing publishing editions.
